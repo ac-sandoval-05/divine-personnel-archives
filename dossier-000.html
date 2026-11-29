@@ -1,0 +1,367 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subject 000 | Saint Slaphael</title>
+
+<style>
+:root {
+  color-scheme: dark;
+  --gold: #c5a35c;
+  --paper: #e8dcc4;
+  --line: #66522e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #101014;
+  color: var(--paper);
+  font: 17px/1.65 Georgia, serif;
+}
+
+header {
+  padding: 3rem 1rem;
+  text-align: center;
+  background: radial-gradient(ellipse at top,#392725,#101014 75%);
+  border-bottom: 1px solid var(--line);
+}
+
+h1 {
+  font-size: clamp(2.2rem,6vw,4rem);
+  line-height: 1.1;
+  margin: 1rem 0;
+}
+
+h1,h2,h3,a { color: var(--gold); }
+
+small,.stamp {
+  font: 12px/1.5 system-ui;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.stamp {
+  display: inline-block;
+  border: 1px solid var(--line);
+  padding: .35rem .7rem;
+}
+
+nav {
+  text-align: center;
+  padding: 1rem;
+  background: #211b1c;
+  border-bottom: 1px solid var(--line);
+}
+
+nav a {
+  font: 600 14px system-ui;
+  text-decoration: none;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1.5rem;
+}
+
+section { margin: 2rem 0; }
+
+h2 {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .5rem;
+}
+
+.panel {
+  background: #1b191c;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 5px double var(--gold);
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(197,163,92,.15);
+}
+
+.record {
+  padding: .8rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.record strong {
+  display: block;
+  color: var(--gold);
+}
+
+blockquote {
+  border-left: 3px solid #771e29;
+  padding-left: 1rem;
+  margin: 1rem 0;
+  font-style: italic;
+}
+
+.annotation {
+  border-left: 3px solid var(--gold);
+  background: #211b1c;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.signature {
+  color: var(--gold);
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--line);
+  font-size: .85rem;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+@media(max-width:700px) {
+  .profile { grid-template-columns: 1fr; }
+}
+
+@media print {
+  :root { color-scheme: light; }
+  body,header,.panel,.annotation {
+    background: white;
+    color: black;
+  }
+  nav,footer { display: none; }
+  h1,h2,h3,small,.record strong,.signature,.stamp {
+    color: #624b20;
+  }
+  .panel { break-inside: avoid; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <small>Office of Supreme Divine Administration</small>
+  <h1>Saint Slaphael</h1>
+  <p><em>The Patron Saint of Catching These Hands</em></p>
+  <span class="stamp">Subject 000 · Public Personnel Record</span>
+</header>
+
+<nav>
+  <a href="index.html#personnel">
+    &larr; Return to Personnel Directory
+  </a>
+</nav>
+
+<main>
+
+<section class="panel profile">
+
+  <div>
+    <img class="portrait"
+         src="subject-000.jpg"
+         alt="Official portrait of Saint Slaphael">
+    <p style="text-align:center;">
+      <small>Official Personnel Portrait</small>
+    </p>
+  </div>
+
+  <div>
+    <small>Personnel Identification</small>
+    <h2>Official Credentials</h2>
+
+    <div class="record">
+      <strong>Subject Designation</strong>
+      000
+    </div>
+
+    <div class="record">
+      <strong>Name</strong>
+      Saint Slaphael
+    </div>
+
+    <div class="record">
+      <strong>Ancestry</strong>
+      Aasimar
+    </div>
+
+    <div class="record">
+      <strong>Class &amp; Specialization</strong>
+      Priest — Discipline
+    </div>
+
+    <div class="record">
+      <strong>Operational Role</strong>
+      Frontline Support &amp; Battlefield Healing
+    </div>
+
+    <div class="record">
+      <strong>Administrative Title</strong>
+      Director of Absolutely Everything
+    </div>
+
+    <div class="record">
+      <strong>Personnel Status</strong>
+      Active
+    </div>
+
+  </div>
+
+</section>
+
+<section class="panel">
+  <small>Personnel Assessment</small>
+  <h2>Character Overview</h2>
+
+  <p>Saint Slaphael combines divine healing,
+  protective magic, and frontline combat with
+  an unwavering commitment to administrative
+  excellence.</p>
+
+  <p>His stated mission is to preserve the lives
+  of his companions, confront threats to their
+  safety, and ensure that all heroic endeavors
+  are accompanied by appropriate documentation.</p>
+
+  <div class="annotation">
+    <small>Archivist's Annotation</small>
+    <p>The Director's commitment to documentation
+    is commendable, particularly considering that
+    he has delegated nearly all of it.</p>
+    <em>— Seraphina</em>
+  </div>
+</section>
+
+<section class="panel">
+  <small>Operational Capabilities</small>
+  <h2>Combat Specialization</h2>
+
+  <ul>
+    <li>Battlefield healing and recovery.</li>
+    <li>Protective and defensive magic.</li>
+    <li>Frontline combat and damage mitigation.</li>
+    <li>Support of allied personnel.</li>
+  </ul>
+
+  <h3>Signature Equipment</h3>
+  <ul>
+    <li>Sun Blade</li>
+    <li>Shield</li>
+    <li>Half Plate Armor</li>
+    <li>Cloak of Protection</li>
+    <li>Amulet of the Devout +1</li>
+  </ul>
+</section>
+
+<section class="panel">
+  <small>Administrative Authority</small>
+  <h2>Official Appointments</h2>
+
+  <h3>Director of Absolutely Everything</h3>
+  <p>Self-appointed executive authority of the
+  Office of Supreme Divine Administration.</p>
+
+  <span class="stamp">Administrative designation</span>
+
+  <div class="annotation">
+    <small>Archivist's Annotation</small>
+    <p>The breadth of this title should not be
+    mistaken for the breadth of its jurisdiction.</p>
+    <em>— Seraphina</em>
+  </div>
+</section>
+
+<section class="panel">
+  <small>Personnel History</small>
+  <h2>Commendations &amp; Distinctions</h2>
+
+  <p>No formal campaign commendations have
+  been entered into the public record.</p>
+
+  <p><em>Future distinctions will be recorded
+  following documented achievements.</em></p>
+</section>
+
+<section class="panel">
+  <small>Administrative Oversight</small>
+  <h2>Disciplinary Record</h2>
+
+  <p>No formal infractions currently recorded.</p>
+
+  <div class="annotation">
+    <small>Archivist's Annotation</small>
+    <p>An immaculate record. An impressive
+    achievement for a file that has only
+    just been opened.</p>
+    <em>— Seraphina</em>
+  </div>
+</section>
+
+<section class="panel">
+  <small>Recorded Statements</small>
+  <h2>From the Director</h2>
+
+  <blockquote>
+    Your contributions are appreciated,
+    your performance is being monitored,
+    and your objections will be processed
+    in the order in which I find them entertaining.
+  </blockquote>
+
+  <p>— Saint Slaphael</p>
+</section>
+
+<section class="panel">
+  <small>Office of the Chief Archivist</small>
+  <h2>Record Authentication</h2>
+
+  <p>This preliminary personnel dossier is
+  maintained by the Office of the Chief Archivist.
+  Future amendments will reflect documented
+  campaign events and approved public information.</p>
+
+  <p class="signature">Seraphina</p>
+  <p style="margin-top:0;">
+    Chief Archivist &amp; Executive Advisor
+  </p>
+
+  <span class="stamp">Authenticated · DPA-000</span>
+</section>
+
+</main>
+
+<footer>
+  Office of Divine Administration · All miracles subject to budgetary approval.
+  <br>
+  Maintained and authenticated by Seraphina, Chief Archivist.
+  <br>
+  <em>The Director's opinions do not necessarily constitute historical fact.</em>
+  <br><br>
+  Unofficial tabletop campaign project.
+</footer>
+
+</body>
+</html>
