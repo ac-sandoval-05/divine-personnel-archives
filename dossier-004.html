@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subject 004 | Lex</title>
+
+<style>
+
+:root {
+  color-scheme: dark;
+  --gold: #c5a35c;
+  --paper: #f0e7dc;
+  --line: #755a48;
+  --ivory: #f2dfc8;
+  --copper: #efb78c;
+}
+
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #211a19;
+  color: var(--paper);
+  font: 17px/1.65 Georgia, serif;
+}
+
+header {
+  padding: 3rem 1rem;
+  text-align: center;
+  background: radial-gradient(ellipse at top, #604030, #392a25 40%, #211a19 80%);
+  border-bottom: 1px solid var(--line);
+}
+
+h1 {
+  font-size: clamp(2.2rem,6vw,4rem);
+  line-height: 1.1;
+  margin: 1rem 0;
+}
+
+h1,h2,h3 { color: var(--ivory); }
+a { color: var(--copper); }
+
+small,.stamp {
+  font: 12px/1.5 system-ui;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.stamp {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  padding: .35rem .7rem;
+}
+
+nav {
+  text-align: center;
+  padding: 1rem;
+  background: #392a25;
+  border-bottom: 1px solid var(--line);
+}
+
+nav a {
+  font: 600 14px system-ui;
+  text-decoration: none;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1.5rem;
+}
+
+section { margin: 2rem 0; }
+
+h2 {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .5rem;
+}
+
+.panel {
+  background: #30231f;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 5px double var(--ivory);
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(205,140,97,.25);
+}
+
+.record {
+  padding: .8rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.record strong {
+  display: block;
+  color: var(--ivory);
+}
+
+.annotation {
+  border-left: 3px solid var(--gold);
+  background: #2b281b;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.annotation em { color: var(--gold); }
+
+.signature {
+  color: var(--gold);
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--line);
+  font-size: .85rem;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+@media(max-width:700px) {
+  .profile { grid-template-columns: 1fr; }
+}
+
+@media print {
+  :root { color-scheme: light; }
+  body,header,.panel,.annotation {
+    background: white;
+    color: black;
+  }
+  nav,footer { display: none; }
+  h1,h2,h3,small,.record strong,.annotation em,.signature,.stamp {
+    color: #624b20;
+  }
+  .panel { break-inside: avoid; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <small>Office of Supreme Divine Administration</small>
+  <h1>Lex</h1>
+  <p><em>Order in the Arcane.</em></p>
+  <span class="stamp">Subject 004 · Public Personnel Record</span>
+</header>
+
+<nav aria-label="Personnel navigation">
+  <a href="index.html#personnel">
+    &larr; Return to Personnel Directory
+  </a>
+</nav>
+
+<main>
+
+<section class="panel profile">
+
+  <div>
+
+<img class="portrait"
+     src="subject-004.jpg"
+     alt="Official portrait of Lex">
+    <p style="text-align:center;">
+      <small>Official Personnel Portrait</small>
+    </p>
+  </div>
+
+  <div>
+    <small>Personnel Identification</small>
+    <h2>Official Credentials</h2>
+
+    <div class="record">
+      <strong>Subject Designation</strong>
+      004
+    </div>
+
+    <div class="record">
+      <strong>Name</strong>
+      Lex
+    </div>
+
+    <div class="record">
+      <strong>Class &amp; Specialization</strong>
+      Clockwork Soul Sorcerer
+    </div>
+
+    <div class="record">
+      <strong>Operational Role</strong>
+      Arcane Battlefield Support
+    </div>
+
+    <div class="record">
+      <strong>Personnel Status</strong>
+      Public record
+    </div>
+
+  </div>
+
+</section>
+
+<section class="panel">
+  <small>Personnel Assessment</small>
+  <h2>Character Overview</h2>
+
+
+<p>Lex is a Clockwork Soul Sorcerer who provides arcane battlefield support to the party.</p>
+
+<div class="annotation">
+  <small>Archivist's Annotation</small>
+  <p>Personnel may consult the Office of the Chief Archivist for the definition of order. The definition is filed under O.</p>
+  <em>— Seraphina</em>
+</div>
+</section>
+
+<section class="panel">
+  <small>Operational Capabilities</small>
+  <h2>Combat Specialization</h2>
+
+<p>Lex uses arcane magic in a support role during combat.</p>
+</section>
+
+<section class="panel">
+  <small>Administrative Authority</small>
+<h2>Official Appointments</h2>
+
+<p>No appointment is listed in the public record.</p>
+
+</section>
+
+<section class="panel">
+  <small>Personnel History</small>
+  <h2>Commendations &amp; Distinctions</h2>
+
+  <p>No formal campaign commendations have
+  been entered into the public record.</p>
+
+  <p><em>Future distinctions will be recorded
+  following documented achievements.</em></p>
+</section>
+
+<section class="panel">
+  <small>Administrative Oversight</small>
+  <h2>Disciplinary Record</h2>
+
+  <p>No formal infractions are listed in this public record.</p>
+
+</section>
+
+<section class="panel">
+<small>Recorded Statements</small>
+<h2>Notable Quotations</h2>
+
+<p>No verified quotations have been entered into the public record.</p>
+
+<p><em>Future statements will be preserved following documented campaign interactions.</em></p>
+</section>
+
+<section class="panel">
+  <small>Office of the Chief Archivist</small>
+  <h2>Record Authentication</h2>
+
+  <p>This preliminary personnel dossier is
+  maintained by the Office of the Chief Archivist.
+  Future amendments will reflect documented
+  campaign events and approved public information.</p>
+
+  <p class="signature">Seraphina</p>
+  <p style="margin-top:0;">
+    Chief Archivist &amp; Executive Advisor
+  </p>
+
+  <span class="stamp">Authenticated · DPA-004</span>
+</section>
+
+</main>
+
+<footer>
+  Office of Divine Administration · All miracles subject to budgetary approval.
+  <br>
+  Maintained and authenticated by Seraphina, Chief Archivist.
+  <br>
+  <em>The Director's opinions do not necessarily constitute historical fact.</em>
+  <br><br>
+  Unofficial tabletop campaign project.
+</footer>
+
+</body>
+</html>
